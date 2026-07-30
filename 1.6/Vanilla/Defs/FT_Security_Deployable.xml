@@ -74,7 +74,7 @@
 			<turretTopDrawSize>2.0</turretTopDrawSize>
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>FT_Gun_GPMG</turretGunDef>
-			<turretBurstCooldownTime>1.5</turretBurstCooldownTime>
+			<turretBurstCooldownTime>1.25</turretBurstCooldownTime><!--轻机枪1.28~1.6-->
 		</building>
 		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
 		<researchPrerequisites>
@@ -102,11 +102,11 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>
-			<AccuracyTouch>0.30</AccuracyTouch>
+			<AccuracyTouch>0.40</AccuracyTouch>
 			<AccuracyShort>0.64</AccuracyShort>
 			<AccuracyMedium>0.75</AccuracyMedium>
 			<AccuracyLong>0.30</AccuracyLong>
-			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown><!--轻机枪1.28~1.6-->
 			<Mass>15</Mass>
 			<Flammability>0</Flammability>
 		</statBases>
@@ -114,8 +114,8 @@
 			<li>
 				<verbClass>Verb_Shoot</verbClass>
 				<defaultProjectile>Bullet_MiniTurret</defaultProjectile>
-				<warmupTime>1.25</warmupTime>
-				<range>24.9</range>
+				<warmupTime>1.25</warmupTime><!--轻机枪1.44~1.6-->
+				<range>30.9</range><!--定点射程31，手持26-->
 				<minRange>0</minRange>
 				<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
 				<burstShotCount>5</burstShotCount>
@@ -146,11 +146,11 @@
 			<drawSize>1.4</drawSize>
 		</graphicData>
 		<statBases>
-			<AccuracyTouch>0.30</AccuracyTouch>
+			<AccuracyTouch>0.40</AccuracyTouch>
 			<AccuracyShort>0.64</AccuracyShort>
 			<AccuracyMedium>0.75</AccuracyMedium>
 			<AccuracyLong>0.30</AccuracyLong>
-			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown><!--轻机枪1.28~1.6-->
 			<Mass>15</Mass>
 			<Flammability>0</Flammability>
 		</statBases>
@@ -158,8 +158,8 @@
 			<li>
 				<verbClass>Verb_Shoot</verbClass>
 				<defaultProjectile>Bullet_MiniTurret</defaultProjectile>
-				<warmupTime>1.25</warmupTime>
-				<range>24.9</range>
+				<warmupTime>1.45</warmupTime><!--轻机枪1.44~1.6-->
+				<range>25.9</range><!--定点射程31，手持26-->
 				<minRange>0</minRange>
 				<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
 				<burstShotCount>5</burstShotCount>
@@ -209,7 +209,7 @@
 			<turretTopDrawSize>2.0</turretTopDrawSize>
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretGunDef>FT_Gun_HeavyMachinegun</turretGunDef>
-			<turretBurstCooldownTime>2.6</turretBurstCooldownTime>
+			<turretBurstCooldownTime>1.4</turretBurstCooldownTime><!--轻机枪1.28~1.6，旋转机枪1.2~1.5，时间0.9357倍-->
 		</building>
 		<comps>
 			<li Class="CompProperties_Refuelable">
@@ -256,7 +256,7 @@
 			<AccuracyShort>0.80</AccuracyShort>
 			<AccuracyMedium>0.60</AccuracyMedium>
 			<AccuracyLong>0.40</AccuracyLong>
-			<RangedWeapon_Cooldown>2.6</RangedWeapon_Cooldown>
+			<RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown><!--轻机枪1.28~1.6，旋转机枪1.2~1.5，时间0.9357倍-->
 			<Mass>60</Mass>
 			<Flammability>0</Flammability>
 		</statBases>
@@ -264,7 +264,7 @@
 			<li>
 				<verbClass>Verb_Shoot</verbClass>
 				<defaultProjectile>Bullet_MiniTurret</defaultProjectile>
-				<warmupTime>1.75</warmupTime>
+				<warmupTime>1.74</warmupTime><!--轻机枪1.44~1.8，旋转机枪2.0~2.5，时间1.389倍-->
 				<range>30.9</range>
 				<minRange>1.9</minRange>
 				<ticksBetweenBurstShots>7</ticksBetweenBurstShots>
@@ -510,7 +510,7 @@
 			<armorPenetrationBase>0.30</armorPenetrationBase>
 			<stoppingPower>4</stoppingPower>
 			<speed>98</speed>
-			<arcHeightFactor>0.3</arcHeightFactor>
+			<!--<arcHeightFactor>0.3</arcHeightFactor>-->
 			<shadowSize>0.6</shadowSize>
 		</projectile>
 	</ThingDef>
