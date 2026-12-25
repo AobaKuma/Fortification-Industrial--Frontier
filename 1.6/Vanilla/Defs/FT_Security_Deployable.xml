@@ -78,7 +78,7 @@
 		</building>
 		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
 		<researchPrerequisites>
-			<li>BlowbackOperation</li>
+			<li>GasOperation</li>
 			<li>FT_Deployable</li>
 		</researchPrerequisites>
 		<minifiedDef>FT_GPMG_Minified</minifiedDef>
@@ -238,7 +238,7 @@
 		</comps>
 		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
 		<researchPrerequisites>
-			<li>GasOperation</li>
+			<li>BlowbackOperation</li>
 			<li>FT_Deployable</li>
 		</researchPrerequisites>
 	</ThingDef>
